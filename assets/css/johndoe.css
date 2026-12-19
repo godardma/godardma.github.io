@@ -11822,6 +11822,11 @@ pre .code {
     background-color: #688ACF;
 }
 
+.grayed-out {
+    opacity: 0.4;
+    pointer-events: none;
+}
+
 /* Adaptation aux petits écrans */
 @media (max-width: 600px) {
     .thesis-carousel .carousel-item img {
